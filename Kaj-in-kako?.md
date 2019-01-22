@@ -1,1 +1,0 @@
-[Kaj in kako?](https://blog.zabec.net/kaj-je-git-in-kako-zaceti/)
