@@ -1,4 +1,4 @@
-# Welcome to the testgit wiki!
+# Pozdavljeni na testgit wiki strani!
 
 ## Kaj je testgit?
 Testgit je repositorij s pomočjo katerega se seznanjamo z orodjem git.
